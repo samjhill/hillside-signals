@@ -1,0 +1,142 @@
+{
+  "cesp_version": "1.0",
+  "name": "hillside-signals",
+  "display_name": "Hillside Signals",
+  "version": "1.0.0",
+  "description": "Recognize a coding event by ear. Rising wood tones mean done, two taps ask for input, and a falling phrase signals an error. Two variations per event, no speech.",
+  "author": {
+    "name": "Hillside Innovations LLC",
+    "github": "samjhill"
+  },
+  "license": "MIT",
+  "language": "en",
+  "homepage": "https://hillside.llc/signals/",
+  "categories": {
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/task-complete-1.wav",
+          "label": "Done · low",
+          "sha256": "e8f3629e457f5e761f15426415af2aacbbbc71e4af80d4bdb051c2e7eaa8e108"
+        },
+        {
+          "file": "sounds/task-complete-2.wav",
+          "label": "Done · high",
+          "sha256": "f49d0f340ca91279f55b7f7465373b38c1e47224d0b782a6cae955f344df6947"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/input-required-1.wav",
+          "label": "Your turn · low",
+          "sha256": "b462d2ff6e93194830cdcbcded5e6905f2167be948c5f2880f52b5fc6acf02be"
+        },
+        {
+          "file": "sounds/input-required-2.wav",
+          "label": "Your turn · high",
+          "sha256": "40e1b4367e5dfba6304557c3f19abfbc891f5bc00bbc8ae04b39d5e65579839a"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/task-error-1.wav",
+          "label": "Error · low",
+          "sha256": "51ee414575b7884a42e1ff7642c73e1c90d32b4e22822abcf6b0504bcd7e61c3"
+        },
+        {
+          "file": "sounds/task-error-2.wav",
+          "label": "Error · high",
+          "sha256": "fc164a1fdd59e15fdca008333518e6774d9e259193b83509d71c8d03f0e7c552"
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/session-start-1.wav",
+          "label": "Session opened · low",
+          "sha256": "5b7716f9242186aaad95a8d99538019246bb8a6ca52684f6acd93bfd1efd8df2"
+        },
+        {
+          "file": "sounds/session-start-2.wav",
+          "label": "Session opened · high",
+          "sha256": "133e215e77af2153c07842c79e268003be0962abaa4b3ff172bc5b080e7d8319"
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/session-end-1.wav",
+          "label": "Session closed · low",
+          "sha256": "c98bb902e4a6eecfa8c06f205aac1a11beb291088e4a132faa3de14c5a522488"
+        },
+        {
+          "file": "sounds/session-end-2.wav",
+          "label": "Session closed · high",
+          "sha256": "2f59cb816c7cd93269fa9e0b73bd52c274b0af402cfbf797047012f28db8d275"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/task-acknowledge-1.wav",
+          "label": "Accepted · low",
+          "sha256": "08b1abe47aa8c88ac60f7b92c8035fe5d767900ae7e8bef4d1bc2d40991be3c8"
+        },
+        {
+          "file": "sounds/task-acknowledge-2.wav",
+          "label": "Accepted · high",
+          "sha256": "a4545b82d0a82bcd92071b6b2836ec107e3b823c320b6faa45c9ed1fc7ac3580"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/resource-limit-1.wav",
+          "label": "Limit reached · low",
+          "sha256": "1bce83c8a2a5cc5d0fdf7f2b1a359b4a8fb235467e549851eb206cba21f2d795"
+        },
+        {
+          "file": "sounds/resource-limit-2.wav",
+          "label": "Limit reached · high",
+          "sha256": "5f1f56f07ace5246c0af0cfc354114d3d67a0eb1f19c1cb114e4a815c2f98cc3"
+        }
+      ]
+    },
+    "task.progress": {
+      "sounds": [
+        {
+          "file": "sounds/task-progress-1.wav",
+          "label": "In progress · low",
+          "sha256": "71dd6e1d36f3a7a2c94d65536aa8df3627643fadfbf6cdc8b7ace3764efed2cd"
+        },
+        {
+          "file": "sounds/task-progress-2.wav",
+          "label": "In progress · high",
+          "sha256": "a74f8426484264f6107f10c6b31c83d710e22e5abd66d7290e672b68b983c562"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/user-spam-1.wav",
+          "label": "Slow down · low",
+          "sha256": "bbe1da8442a2edf6fdabff2a419e888144dc41cc033a33ed7f45db8113b2e49e"
+        },
+        {
+          "file": "sounds/user-spam-2.wav",
+          "label": "Slow down · high",
+          "sha256": "d0932a731c221c056bc245ec9c86304b9f9b3f30ab1875a9d66aed43e3996f79"
+        }
+      ]
+    }
+  }
+}
