@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hillside Signals"
+  short_description: "Add local sounds for completion, input and errors"
+  brand_color: "#276853"
+  default_prompt: "Use $hillside-signals to add quiet sounds for success, failure and input needed. Keep visual feedback and respect mute."
