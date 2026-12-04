@@ -1,0 +1,17 @@
+{
+  "name": "hillside-innovations",
+  "metadata": {
+    "description": "Local notification sounds for Claude Code on macOS, from Hillside Innovations LLC."
+  },
+  "owner": {
+    "name": "Hillside Innovations LLC"
+  },
+  "plugins": [
+    {
+      "name": "hillside-signals",
+      "source": "./plugins/hillside-signals",
+      "description": "Hear distinct cues for turn completion, waiting prompts and API errors in Claude Code on macOS.",
+      "category": "productivity"
+    }
+  ]
+}

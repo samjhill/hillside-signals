@@ -1,0 +1,53 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/afplay",
+            "args": [
+              "-v",
+              "0.55",
+              "${CLAUDE_PLUGIN_ROOT}/sounds/done.wav"
+            ],
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/afplay",
+            "args": [
+              "-v",
+              "0.55",
+              "${CLAUDE_PLUGIN_ROOT}/sounds/waiting.wav"
+            ],
+            "timeout": 3
+          }
+        ],
+        "matcher": "^(permission_prompt|elicitation_dialog|elicitation_url_dialog)$"
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/afplay",
+            "args": [
+              "-v",
+              "0.55",
+              "${CLAUDE_PLUGIN_ROOT}/sounds/error.wav"
+            ],
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

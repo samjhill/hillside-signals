@@ -1,0 +1,19 @@
+{
+  "name": "hillside-signals",
+  "version": "1.0.0",
+  "description": "Hear distinct cues for turn completion, waiting prompts and API errors in Claude Code on macOS.",
+  "author": {
+    "name": "Hillside Innovations LLC"
+  },
+  "homepage": "https://hillside.llc/signals/#claude-code",
+  "license": "MIT",
+  "network": {
+    "hosts": []
+  },
+  "keywords": [
+    "macos",
+    "notifications",
+    "sounds",
+    "hooks"
+  ]
+}

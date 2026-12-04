@@ -16,6 +16,20 @@ Recognize what your coding agent needs while you’re looking at a different win
 | Still working | A short up-and-back pattern | `task.progress` |
 | Too many prompts | Four quick steps down | `user.spam` |
 
+## Claude Code on Mac
+
+Want to know when to come back to the terminal? The optional [Mac plugin](plugins/hillside-signals/) uses three cues from this pack. It plays a rising phrase when a turn ends, a double knock for a waiting permission or input form, and a falling phrase for an API error. A finished turn can still have more work to do.
+
+[Review the hooks](plugins/hillside-signals/hooks/hooks.json) before installing. They only run the Mac audio player with local WAVs. From a project directory, use a current Claude Code CLI (tested with 2.1.337).
+
+```sh
+claude plugin install hillside-signals --marketplace samjhill/hillside-signals --scope local
+```
+
+This adds a catalog to your Claude preferences and enables the plugin locally for this project. Restart Claude Code, then use the Installed tab in `/plugin` to turn it off or remove it. Waiting alerts can take a few seconds and may be skipped if you respond promptly. Avoid running two sound plugins for the same events.
+
+[Try one session without installing](https://hillside.llc/signals/#claude-code) · [Compare four project styles for $5 total](https://hillside.llc/signals/#projects)
+
 ## Add sounds to an app with a coding assistant
 
 This repository also works as an [Agent Skill](SKILL.md). It includes the audio, a checksum for every file and the license. No API key or payment is needed.
@@ -23,10 +37,10 @@ This repository also works as an [Agent Skill](SKILL.md). It includes the audio,
 In your project, use the [skills CLI](https://skills.sh/docs) and choose a project install with your preferred coding assistant.
 
 ```sh
-npx skills add samjhill/hillside-signals --skill hillside-signals
+npx skills add hillside.llc --skill hillside-signals
 ```
 
-For a manual install, [download the skill ZIP](https://github.com/samjhill/hillside-signals/archive/refs/heads/main.zip), unzip it and rename the folder `hillside-signals`. Put that folder in your project’s skills directory. The PeonPing download above is the original audio pack.
+For a manual install, [download the skill ZIP](https://hillside.llc/signals/hillside-signals-skill.zip) and extract the contents into a folder called `hillside-signals`. Put that folder in your project’s skills directory. The PeonPing download above is the original audio pack.
 
 Try this request after installing.
 
@@ -55,4 +69,4 @@ Hillside Signals is free and complete. If you run several projects at once, [com
 
 [Get Pocket Tones for $5 on Stripe](https://buy.stripe.com/dRmdR92vg1g16dX74R7AI00?client_reference_id=hillside_skill_readme_v1) · [See the commercial license](https://hillside.llc/pocket-tones/license.txt)
 
-The one-time purchase includes 48 WAVs and four PeonPing packs made from those sounds. The paid files can be embedded in finished work. Keep them out of public source repositories and standalone sound libraries.
+The one-time purchase includes 48 WAVs plus four PeonPing packs and four Claude Code plugins for Mac made from those sounds. The paid files can be embedded in finished work. Keep them out of public source repositories and standalone sound libraries.
