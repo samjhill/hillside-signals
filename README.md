@@ -2,7 +2,7 @@
 
 Recognize what your coding agent needs while you’re looking at a different window. Each event has its own short musical phrase in two pitches. The rhythm and direction stay the same.
 
-[Listen to the cues](https://hillside.llc/signals/) · [Download the free pack](https://github.com/samjhill/hillside-signals/releases/download/v1.0.0/hillside-signals.zip)
+[Listen to the cues](https://hillside.llc/signals/) · [Download the free pack](https://github.com/samjhill/hillside-signals/releases/download/v1.0.0/hillside-signals.zip) · [Use with Codex](#codex-project-install-with-json-output)
 
 | What happened | What you’ll hear | CESP event |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ This adds a catalog to your Claude preferences and enables the plugin locally fo
 
 This repository also works as an [Agent Skill](SKILL.md). It includes the audio, a checksum for every file and the license. No API key or payment is needed.
 
-In your project, use the [skills CLI](https://skills.sh/docs) and choose a project install with your preferred coding assistant.
+Check `node --version` first. The tested [skills CLI](https://skills.sh/docs) version 1.10.1 requires Node.js 22.20.0 or newer. With an older version, use the manual ZIP below. Otherwise, run this in your project and choose your coding assistant.
 
 ```sh
 npx skills add hillside.llc --skill hillside-signals
@@ -45,6 +45,18 @@ For a manual install, [download the skill ZIP](https://hillside.llc/signals/hill
 Try this request after installing.
 
 > Use $hillside-signals to play a quiet rising sound after a successful save and a falling sound if it fails. Keep the visual confirmation and honor mute. Include the license and test that a second render does not replay the sound.
+
+### Codex project install with JSON output
+
+For an automated setup, use the GitHub source. The skills CLI version tested here supports JSON output for GitHub and rejects it for the domain command above.
+
+After the project owner approves the install, run this in the project directory. The `-y` flag skips confirmation.
+
+```sh
+npx skills@1.10.1 add samjhill/hillside-signals --skill hillside-signals -a codex --copy -y --json
+```
+
+Read the JSON array on standard output. Check for `"name": "hillside-signals"`, `"status": "installed"` and `"scope": "project"`. The command copies the skill into `.agents/skills/hillside-signals/` and updates `skills-lock.json`. The copy includes the Mac plugin files. Enabling that plugin is a separate step.
 
 ## Try it with PeonPing
 
